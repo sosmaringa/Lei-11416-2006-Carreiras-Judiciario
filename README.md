@@ -1,5 +1,7 @@
 # Lei nº 11.416, de 2006 — Áudio completo
 
+Áudio produzido em 12 de dezembro de 2026.
+
 Lei nº 11.416, de 15 de dezembro de 2006 (dispõe sobre as Carreiras dos Servidores do Poder Judiciário da União) — texto compilado, em áudio, em português, lida do início ao fim.
 
 **Ouça online:** https://sosmaringa.github.io/Lei-11416-2006-Carreiras-Judiciario/
